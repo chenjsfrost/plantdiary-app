@@ -1,0 +1,14 @@
+{
+  "short_name": "PlantDiary",
+  "name": "PlantDiary: track your plants",
+  "icons": [
+    { "src": "logo192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "logo512.png", "type": "image/png", "sizes": "512x512" }
+  ],
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2F6B3F",
+  "background_color": "#F6F8F4"
+}
